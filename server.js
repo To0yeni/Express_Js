@@ -8,7 +8,7 @@ app.get("/home", (req, res) => {
 });
 
 app.get("/contact-us", (req, res) => {
-    res.send("contact us")
+    res.send("Contact us")
 })
 
 app.get("/about", (req, res) => {
